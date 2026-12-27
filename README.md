@@ -82,8 +82,8 @@ docs/img/           Capturas de este README
 No hay nada que instalar:
 
 ```bash
-git clone https://github.com/LughDio/PreEntrega3-Diotallevi.git
-cd PreEntrega3-Diotallevi
+git clone https://github.com/LughDio/piscinas-san-jose.git
+cd piscinas-san-jose
 python3 -m http.server 8080   # y abrir http://localhost:8080
 ```
 
