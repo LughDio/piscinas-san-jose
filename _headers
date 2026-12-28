@@ -1,0 +1,15 @@
+# Caché para archivos que casi no cambian.
+# El HTML, el CSS y el JS quedan con la caché normal de Netlify,
+# así un cambio en la página se ve enseguida.
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/img/*
+  Cache-Control: public, max-age=604800
+
+/vid/*
+  Cache-Control: public, max-age=604800
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8

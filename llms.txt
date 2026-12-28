@@ -1,0 +1,31 @@
+# Piscinas San José
+
+> Empresa familiar que construye piletas de hormigón a medida y hace mantenimiento de piletas, en Entre Ríos (Colón, San José, Concepción del Uruguay, Gualeguaychú y alrededores) y en zona norte de Buenos Aires. 36 años de experiencia. Presupuesto sin cargo por WhatsApp.
+
+## Qué hacemos
+
+- Construcción de piletas de hormigón a medida. Hicimos piletas desde 6x3 hasta 15x5 metros, y cada una se hace del tamaño que necesita el cliente.
+- Mantenimiento y limpieza de piletas, semanal o quincenal.
+
+## Dónde trabajamos
+
+- Entre Ríos: Colón, San José, Concepción del Uruguay, Gualeguaychú y alrededores.
+- Zona norte de Buenos Aires: hicimos obras en Pilar, San Isidro y Muñiz, entre otras.
+
+## Quiénes somos
+
+- Empresa familiar con 36 años de experiencia. Las obras las hacen Angel y Marcelo Diotallevi.
+
+## Contacto
+
+- WhatsApp: +54 9 3447 64-8891 (https://wa.me/5493447648891)
+- Instagram: https://www.instagram.com/piscinas.sanjose
+- Facebook: https://www.facebook.com/piscinas.sanjose.ok
+- Para pedir presupuesto conviene mandar la localidad y las medidas que se tienen en mente.
+
+## Secciones de la página
+
+- [Trabajos](https://piscinassanjose.netlify.app/#trabajos): fotos de piletas terminadas y de obras en marcha.
+- [Servicios](https://piscinassanjose.netlify.app/#servicios): construcción a medida y mantenimiento.
+- [Nosotros](https://piscinassanjose.netlify.app/#nosotros): quiénes hacen las obras.
+- [Contacto](https://piscinassanjose.netlify.app/#contacto): WhatsApp y formulario de consulta.
