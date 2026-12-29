@@ -630,6 +630,9 @@ h2 {
   color: var(--muted);
   text-align: center;
 }
+.obras-marcha__sub--next {
+  margin-top: 40px;
+}
 .gallery--marcha li {
   flex-basis: 64%;
 }
