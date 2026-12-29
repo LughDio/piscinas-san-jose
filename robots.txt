@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://piscinassanjose.netlify.app/sitemap.xml
+Sitemap: https://piscinassanjose.com.ar/sitemap.xml

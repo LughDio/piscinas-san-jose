@@ -25,7 +25,7 @@
 
 ## Secciones de la página
 
-- [Trabajos](https://piscinassanjose.netlify.app/#trabajos): fotos de piletas terminadas y de obras en marcha.
-- [Servicios](https://piscinassanjose.netlify.app/#servicios): construcción a medida y mantenimiento.
-- [Nosotros](https://piscinassanjose.netlify.app/#nosotros): quiénes hacen las obras.
-- [Contacto](https://piscinassanjose.netlify.app/#contacto): WhatsApp y formulario de consulta.
+- [Trabajos](https://piscinassanjose.com.ar/#trabajos): fotos de piletas terminadas y de obras en marcha.
+- [Servicios](https://piscinassanjose.com.ar/#servicios): construcción a medida y mantenimiento.
+- [Nosotros](https://piscinassanjose.com.ar/#nosotros): quiénes hacen las obras.
+- [Contacto](https://piscinassanjose.com.ar/#contacto): WhatsApp y formulario de consulta.
