@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://piscinassanjose.netlify.app/"><b>Ver el sitio →</b></a>
+  <a href="https://piscinassanjose.com.ar/"><b>Ver el sitio →</b></a>
   &nbsp;·&nbsp;
   <a href="#english-summary">English summary</a>
 </p>

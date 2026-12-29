@@ -1,3 +1,6 @@
+# La dirección vieja de Netlify lleva al dominio propio
+https://piscinassanjose.netlify.app/*  https://piscinassanjose.com.ar/:splat  301!
+
 # Las páginas viejas ahora son secciones de la página principal
 /pages/acercade               /#nosotros   301
 /pages/acercade.html          /#nosotros   301
